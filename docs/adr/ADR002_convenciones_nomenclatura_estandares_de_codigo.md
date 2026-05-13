@@ -54,6 +54,8 @@ Se utilizará *PascalCase* para clases y *camelCase* para métodos y variables. 
 
 - **release/*:** Preparación para despliegues de versión.
 
+La política de **integración continua** (workflows de GitHub Actions, disparadores por rama y ejecución acotada en `feature/*`) se documenta en **[ADR-004](ADR004_estrategia_ci_cd_github_actions.md)**.
+
 ``` mermaid
 gitGraph
     commit id: "v1.0.0"
